@@ -1,0 +1,65 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!example.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform directories
+.terraform/
+.terraform.lock.hcl
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+
+# SSH/Private Keys
+*.pem
+*.key
+*.pub
+private_key*
+id_rsa*
+!*.pub
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Credentials and secrets
+credentials.json
+secrets.json
+aws_credentials
+~/.ssh/
+
+# Terraform Cloud/Enterprise
+.terraformrc
+terraform.rc
+
+# Local development
+*.log
+local.env
+.terraform.d/
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude everything in cache directories
+**/.cache/
+**/cache/
+
+# Temporary files
+tmp/
+temp/
